@@ -1,0 +1,12 @@
+.venv
+*/client_replies
+*/metrics
+*/audit_report_*.txt
+*.db
+*/*.png
+**/__pycache__/*
+*.log
+*.csv
+**/*.pkl
+*.env
+*.pt

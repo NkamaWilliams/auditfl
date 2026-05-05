@@ -1,0 +1,9 @@
+flwr[simulation]
+torch
+torchvision
+flwr-datasets
+ecdsa
+solana
+solders
+sqlalchemy
+psycopg2-binary
